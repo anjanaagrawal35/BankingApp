@@ -71,7 +71,7 @@ final class Apple_BankingAppTests: XCTestCase {
 
 final class FakeAuthService: AuthService {
     var result: Result<Void, Error> = .success(())
-    func login(username: String, password: String) async throws { try result.get() }
+    func login(_ username: String, _ password: String) async throws { try result.get() }
 }
 
 final class FakeCustomerRepository: CustomerRepositary, @unchecked Sendable {
